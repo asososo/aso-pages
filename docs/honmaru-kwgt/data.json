@@ -1,0 +1,19 @@
+{
+  "updated_at": "2026-12-11T02:37:00+08:00",
+  "weather": {
+    "condition": "雨天",
+    "temp": 18,
+    "rain_chance": 70
+  },
+  "steps": null,
+  "yesterday_steps": 6952,
+  "open_todos": 2,
+  "overdue_todos": 0,
+  "scroll_state": 1,
+  "character": {
+    "pose": 3,
+    "x": 35,
+    "y": 57
+  },
+  "room_image": "room.png"
+}
