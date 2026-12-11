@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:44:32+08:00",
+  "updated_at": "2026-12-11T15:14:34+08:00",
   "weather": {
     "condition": "附近有陣雨",
     "temp": 21,
@@ -12,10 +12,10 @@
   "scroll_state": 1,
   "water_today": 2,
   "water_due_now": 1,
-  "water_hour": 14,
+  "water_hour": 15,
   "character": {
-    "pose": 6,
-    "updatedAt": "2026-12-11T06:44:17.964Z",
+    "pose": 5,
+    "updatedAt": "2026-12-11T07:14:17.177Z",
     "x": 41,
     "y": 71.5
   },
