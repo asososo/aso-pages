@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:44:41+08:00",
+  "updated_at": "2026-12-11T13:14:31+08:00",
   "weather": {
     "condition": "多雲",
     "temp": 19,
@@ -11,10 +11,10 @@
   "overdue_todos": 0,
   "scroll_state": 1,
   "character": {
-    "pose": 4,
-    "updatedAt": "2026-12-11T04:44:13.384Z",
-    "x": 50,
-    "y": 48
+    "pose": 2,
+    "updatedAt": "2026-12-11T05:14:20.591Z",
+    "x": 23,
+    "y": 64
   },
   "room_image": "room.png"
 }
