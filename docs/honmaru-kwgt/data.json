@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-12T00:44:16+08:00",
+  "updated_at": "2026-12-12T01:14:45+08:00",
   "weather": {
     "condition": null,
     "temp": null,
     "rain_chance": null
   },
   "steps": null,
-  "yesterday_steps": null,
-  "open_todos": 3,
-  "overdue_todos": 1,
-  "scroll_state": 5,
+  "yesterday_steps": 3678,
+  "open_todos": 1,
+  "overdue_todos": 0,
+  "scroll_state": 1,
   "water_today": 6,
   "water_due_now": 0,
   "water_hour": -1,
