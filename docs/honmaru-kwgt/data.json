@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:44:49+08:00",
+  "updated_at": "2026-12-11T20:14:40+08:00",
   "weather": {
     "condition": "陣雨",
     "temp": 20,
@@ -12,12 +12,12 @@
   "scroll_state": 2,
   "water_today": 6,
   "water_due_now": 1,
-  "water_hour": 19,
+  "water_hour": 20,
   "character": {
-    "pose": 1,
-    "updatedAt": "2026-12-11T11:44:25.324Z",
-    "x": 35,
-    "y": 57
+    "pose": 5,
+    "updatedAt": "2026-12-11T11:59:08.967Z",
+    "x": 41,
+    "y": 71.5
   },
   "room_image": "room.png"
 }
