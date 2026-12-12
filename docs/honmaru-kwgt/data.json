@@ -19,5 +19,11 @@
     "x": 41,
     "y": 71.5
   },
-  "room_image": "room.png"
+  "room_image": "room.png",
+  "diet": {
+    "calories": 5,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 1
+  }
 }
