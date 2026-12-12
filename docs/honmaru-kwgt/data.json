@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:44:40+08:00",
+  "updated_at": "2026-12-12T11:06:03+08:00",
   "weather": {
     "condition": "陣雨",
     "temp": 21,
@@ -12,18 +12,18 @@
   "scroll_state": 0,
   "water_today": 1,
   "water_due_now": 1,
-  "water_hour": 10,
-  "character": {
-    "pose": 5,
-    "updatedAt": "2026-12-12T02:44:18.221Z",
-    "x": 41,
-    "y": 71.5
-  },
-  "room_image": "room.png",
+  "water_hour": 11,
   "diet": {
     "calories": 5,
     "protein": 0,
     "fat": 0,
     "carbs": 1
-  }
+  },
+  "character": {
+    "pose": 5,
+    "updatedAt": "2026-12-12T02:57:51.984Z",
+    "x": 41,
+    "y": 71.5
+  },
+  "room_image": "room.png"
 }
