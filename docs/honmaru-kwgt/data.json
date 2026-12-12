@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13T02:44:59+08:00",
+  "updated_at": "2026-12-13T03:15:46+08:00",
   "weather": {
     "condition": "多雲時晴",
     "temp": 22,
-    "rain_chance": 4
+    "rain_chance": 8
   },
   "steps": null,
-  "yesterday_steps": 37224,
+  "yesterday_steps": 36820,
   "open_todos": 1,
   "overdue_todos": 0,
   "scroll_state": 1,
