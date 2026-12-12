@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T18:44:48+08:00",
+  "updated_at": "2026-12-12T19:14:47+08:00",
   "weather": {
     "condition": "多雲時晴",
     "temp": 24,
-    "rain_chance": 4
+    "rain_chance": 6
   },
   "steps": 1319,
   "yesterday_steps": 13090,
@@ -11,8 +11,8 @@
   "overdue_todos": 0,
   "scroll_state": 1,
   "water_today": 5,
-  "water_due_now": 0,
-  "water_hour": 18,
+  "water_due_now": 1,
+  "water_hour": 19,
   "diet": {
     "calories": 1693,
     "protein": 56.9,
