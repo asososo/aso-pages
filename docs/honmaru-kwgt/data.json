@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T20:15:06+08:00",
+  "updated_at": "2026-12-13T20:44:57+08:00",
   "weather": {
     "condition": "多雲",
     "temp": 25,
-    "rain_chance": 17
+    "rain_chance": 24
   },
   "steps": 7522,
   "yesterday_steps": 37239,
@@ -21,7 +21,7 @@
   },
   "character": {
     "pose": 2,
-    "updatedAt": "2026-12-13T12:14:50.326Z",
+    "updatedAt": "2026-12-13T12:44:40.251Z",
     "x": 55,
     "y": 70
   },
