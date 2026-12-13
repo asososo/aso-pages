@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-14T05:44:54+08:00",
+  "updated_at": "2026-12-14T06:14:55+08:00",
   "weather": {
-    "condition": "雨天",
+    "condition": "陣雨",
     "temp": 21,
-    "rain_chance": 54
+    "rain_chance": 52
   },
   "steps": null,
   "yesterday_steps": 39229,
   "open_todos": 1,
   "overdue_todos": 0,
   "scroll_state": 1,
-  "water_today": 6,
+  "water_today": 0,
   "water_due_now": 0,
   "water_hour": -1,
   "diet": {
