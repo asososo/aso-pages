@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:44:40+08:00",
+  "updated_at": "2026-12-14T22:14:46+08:00",
   "weather": {
     "condition": "晴朗",
     "temp": 18,
@@ -12,7 +12,7 @@
   "scroll_state": 1,
   "water_today": 3,
   "water_due_now": 1,
-  "water_hour": 21,
+  "water_hour": 22,
   "diet": {
     "calories": 2360,
     "protein": 83,
@@ -20,8 +20,8 @@
     "carbs": 244
   },
   "character": {
-    "pose": 5,
-    "updatedAt": "2026-12-14T13:44:30.481Z",
+    "pose": 7,
+    "updatedAt": "2026-12-14T14:14:29.253Z",
     "x": 35.5,
     "y": 48
   },
