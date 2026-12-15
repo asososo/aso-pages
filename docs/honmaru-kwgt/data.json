@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:45:13+08:00",
+  "updated_at": "2026-12-16T06:15:09+08:00",
   "weather": {
     "condition": "多雲",
     "temp": 18,
@@ -10,7 +10,7 @@
   "open_todos": 1,
   "overdue_todos": 1,
   "scroll_state": 5,
-  "water_today": 5,
+  "water_today": 0,
   "water_due_now": 0,
   "water_hour": -1,
   "diet": {
