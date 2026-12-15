@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T17:45:14+08:00",
+  "updated_at": "2026-12-15T18:15:11+08:00",
   "weather": {
     "condition": "晴朗",
     "temp": 21,
-    "rain_chance": 7
+    "rain_chance": 5
   },
   "steps": null,
   "yesterday_steps": 54493,
@@ -11,8 +11,8 @@
   "overdue_todos": 0,
   "scroll_state": 1,
   "water_today": 2,
-  "water_due_now": 0,
-  "water_hour": 17,
+  "water_due_now": 1,
+  "water_hour": 18,
   "diet": {
     "calories": 780,
     "protein": 20,
@@ -20,10 +20,10 @@
     "carbs": 90
   },
   "character": {
-    "pose": 7,
-    "updatedAt": "2026-12-15T09:44:52.174Z",
-    "x": 41,
-    "y": 71.5
+    "pose": 5,
+    "updatedAt": "2026-12-15T10:14:51.024Z",
+    "x": 35.5,
+    "y": 48
   },
   "room_image": "room.png"
 }
