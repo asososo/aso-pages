@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:15:39+08:00",
+  "updated_at": "2026-12-16T23:45:17+08:00",
   "weather": {
     "condition": "多雲時晴",
     "temp": 21,
@@ -20,10 +20,10 @@
     "carbs": 243
   },
   "character": {
-    "pose": 3,
-    "updatedAt": "2026-12-16T15:15:01.827Z",
-    "x": 74,
-    "y": 61
+    "pose": 2,
+    "updatedAt": "2026-12-16T15:44:50.022Z",
+    "x": 55,
+    "y": 70
   },
   "room_image": "room.png"
 }
