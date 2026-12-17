@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:15:48+08:00",
+  "updated_at": "2026-12-17T23:45:04+08:00",
   "weather": {
     "condition": "有霧",
     "temp": 19,
@@ -21,9 +21,9 @@
   },
   "character": {
     "pose": 1,
-    "updatedAt": "2026-12-17T15:15:04.793Z",
-    "x": 62,
-    "y": 71
+    "updatedAt": "2026-12-17T15:44:40.147Z",
+    "x": 28,
+    "y": 53
   },
   "room_image": "room.png"
 }
