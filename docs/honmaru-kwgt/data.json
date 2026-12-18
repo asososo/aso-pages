@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T21:15:45+08:00",
+  "updated_at": "2026-12-18T21:45:22+08:00",
   "weather": {
-    "condition": "有霧",
+    "condition": "多雲時晴",
     "temp": 21,
     "rain_chance": 2
   },
@@ -20,8 +20,8 @@
     "carbs": 135.4
   },
   "character": {
-    "pose": 2,
-    "updatedAt": "2026-12-18T13:15:23.192Z",
+    "pose": 3,
+    "updatedAt": "2026-12-18T13:44:57.437Z",
     "x": 46,
     "y": 77
   },
