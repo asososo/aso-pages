@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:15:00+08:00",
+  "updated_at": "2026-12-18T18:46:41+08:00",
   "weather": {
     "condition": "多雲",
     "temp": 22,
@@ -14,16 +14,16 @@
   "water_due_now": 1,
   "water_hour": 18,
   "diet": {
-    "calories": 850,
-    "protein": 44.4,
-    "fat": 36.1,
-    "carbs": 83.4
+    "calories": 1315,
+    "protein": 52.9,
+    "fat": 64.1,
+    "carbs": 128.4
   },
   "character": {
-    "pose": 5,
-    "updatedAt": "2026-12-18T10:14:42.900Z",
-    "x": 35.5,
-    "y": 48
+    "pose": 3,
+    "updatedAt": "2026-12-18T10:46:09.738Z",
+    "x": 46,
+    "y": 77
   },
   "room_image": "room.png"
 }
