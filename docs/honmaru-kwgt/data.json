@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-19T23:45:16+08:00",
+  "updated_at": "2026-12-20T00:15:01+08:00",
   "weather": {
-    "condition": "小雨",
+    "condition": "陣雨",
     "temp": 18,
-    "rain_chance": 79
+    "rain_chance": 48
   },
   "steps": null,
-  "yesterday_steps": 15726,
+  "yesterday_steps": null,
   "open_todos": 0,
   "overdue_todos": 0,
   "scroll_state": 0,
   "water_today": 0,
-  "water_due_now": 1,
-  "water_hour": 23,
+  "water_due_now": 0,
+  "water_hour": -1,
   "diet": {
     "calories": 1506,
     "protein": 42,
