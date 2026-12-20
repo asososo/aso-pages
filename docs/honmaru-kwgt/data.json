@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T11:15:26+08:00",
+  "updated_at": "2026-12-20T11:45:17+08:00",
   "weather": {
     "condition": "多雲",
-    "temp": 17,
+    "temp": 16,
     "rain_chance": 16
   },
   "steps": null,
@@ -20,8 +20,8 @@
     "carbs": 198
   },
   "character": {
-    "pose": 5,
-    "updatedAt": "2026-12-20T03:14:59.548Z",
+    "pose": 6,
+    "updatedAt": "2026-12-20T03:44:55.495Z",
     "x": 41,
     "y": 71.5
   },
