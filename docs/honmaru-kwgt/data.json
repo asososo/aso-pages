@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T03:15:35+08:00",
+  "updated_at": "2026-12-22T03:45:36+08:00",
   "weather": {
     "condition": "晴朗",
-    "temp": 14,
+    "temp": 13,
     "rain_chance": 2
   },
   "steps": null,
