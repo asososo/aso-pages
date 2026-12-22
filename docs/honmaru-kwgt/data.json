@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T17:15:09+08:00",
+  "updated_at": "2026-12-22T17:44:48+08:00",
   "weather": {
-    "condition": "多雲",
-    "temp": 22,
+    "condition": "多雲時晴",
+    "temp": 21,
     "rain_chance": 2
   },
   "steps": 36,
@@ -20,10 +20,10 @@
     "carbs": 80.5
   },
   "character": {
-    "pose": 1,
-    "updatedAt": "2026-12-22T09:14:46.787Z",
-    "x": 28,
-    "y": 53
+    "pose": 5,
+    "updatedAt": "2026-12-22T09:44:33.985Z",
+    "x": 35.5,
+    "y": 48
   },
   "room_image": "room.png"
 }
