@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T04:45:07+08:00",
+  "updated_at": "2026-12-23T05:14:56+08:00",
   "weather": {
-    "condition": "附近有陣雨",
-    "temp": 17,
-    "rain_chance": 67
+    "condition": "小雨",
+    "temp": 18,
+    "rain_chance": 50
   },
   "steps": null,
   "yesterday_steps": 36,
