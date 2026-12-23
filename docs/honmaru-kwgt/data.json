@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T09:15:39+08:00",
+  "updated_at": "2026-12-23T09:45:21+08:00",
   "weather": {
     "condition": "多雲",
-    "temp": 24,
-    "rain_chance": 43
+    "temp": 22,
+    "rain_chance": 9
   },
-  "steps": 26,
+  "steps": 94,
   "yesterday_steps": 7879,
   "open_todos": 0,
   "overdue_todos": 0,
@@ -20,8 +20,8 @@
     "carbs": 124.8
   },
   "character": {
-    "pose": 7,
-    "updatedAt": "2026-12-23T01:15:16.422Z",
+    "pose": 5,
+    "updatedAt": "2026-12-23T01:44:59.304Z",
     "x": 41,
     "y": 71.5
   },
