@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T07:15:03+08:00",
+  "updated_at": "2026-12-24T07:45:01+08:00",
   "weather": {
     "condition": "多雲",
-    "temp": 19,
+    "temp": 21,
     "rain_chance": 2
   },
   "steps": null,
